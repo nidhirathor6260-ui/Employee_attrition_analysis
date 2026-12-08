@@ -1,0 +1,95 @@
+-- ============================================================================
+-- Power BI DAX Measures for Employee Attrition Dashboard
+-- Table assumed: 'powerbi_employee_master' (or 'vw_employee_master' from MySQL)
+-- ============================================================================
+
+-- 1. Core Workforce KPIs
+Total Employees =
+COUNTROWS('powerbi_employee_master')
+
+Employees Left =
+CALCULATE(
+    COUNTROWS('powerbi_employee_master'),
+    'powerbi_employee_master'[Attrition] = "Yes"
+)
+
+Employees Stayed =
+CALCULATE(
+    COUNTROWS('powerbi_employee_master'),
+    'powerbi_employee_master'[Attrition] = "No"
+)
+
+Attrition Rate =
+DIVIDE([Employees Left], [Total Employees], 0)
+
+Retention Rate =
+DIVIDE([Employees Stayed], [Total Employees], 0)
+
+-- 2. Compensation, Tenure & Workload Measures
+Average Monthly Income =
+AVERAGE('powerbi_employee_master'[MonthlyIncome])
+
+Average Income (Left) =
+CALCULATE(
+    AVERAGE('powerbi_employee_master'[MonthlyIncome]),
+    'powerbi_employee_master'[Attrition] = "Yes"
+)
+
+Average Income (Stayed) =
+CALCULATE(
+    AVERAGE('powerbi_employee_master'[MonthlyIncome]),
+    'powerbi_employee_master'[Attrition] = "No"
+)
+
+Average Tenure (Years) =
+AVERAGE('powerbi_employee_master'[YearsAtCompany])
+
+Overtime Employees =
+CALCULATE(
+    COUNTROWS('powerbi_employee_master'),
+    'powerbi_employee_master'[OverTime] = "Yes"
+)
+
+Overtime Share =
+DIVIDE([Overtime Employees], [Total Employees], 0)
+
+Overtime Attrition Rate =
+CALCULATE(
+    [Attrition Rate],
+    'powerbi_employee_master'[OverTime] = "Yes"
+)
+
+Non-Overtime Attrition Rate =
+CALCULATE(
+    [Attrition Rate],
+    'powerbi_employee_master'[OverTime] = "No"
+)
+
+-- 3. Risk & ML Watchlist Measures (Page 4)
+Active High-Risk Headcount =
+CALCULATE(
+    COUNTROWS('powerbi_employee_master'),
+    'powerbi_employee_master'[Attrition] = "No",
+    'powerbi_employee_master'[OperationalRiskTier] IN {"Critical Risk", "High Risk"}
+)
+
+Avg Predicted Attrition Risk =
+AVERAGE('powerbi_employee_master'[PredictedAttritionProbability])
+
+Active ML High-Risk Employees =
+CALCULATE(
+    COUNTROWS('powerbi_employee_master'),
+    'powerbi_employee_master'[Attrition] = "No",
+    'powerbi_employee_master'[PredictedAttritionRiskBand] = "High Risk"
+)
+
+-- 4. Conditional Formatting Color Helper
+Attrition Risk Color =
+VAR Rate = [Attrition Rate]
+RETURN
+    SWITCH(
+        TRUE(),
+        Rate >= 0.25, "#C0392B",
+        Rate >= 0.1612, "#E67E22",
+        "#2E86AB"
+    )

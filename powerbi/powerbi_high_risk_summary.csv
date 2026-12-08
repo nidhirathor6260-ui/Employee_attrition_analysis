@@ -1,0 +1,37 @@
+Department,JobRole,OperationalRiskTier,TotalEmployees,EmployeesLeft,ActiveEmployees,AvgMonthlyIncome,AvgPredictedRiskPct,ObservedAttritionRatePct,RecommendedHRAction
+Sales,Sales Representative,Critical Risk,10,8,2,2054.8,91.73,80.0,"Immediate manager check-in, overtime cap, and entry-level pay/commission review"
+Sales,Sales Representative,High Risk,5,4,1,2624.8,89.2,80.0,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Research & Development,Laboratory Technician,Critical Risk,21,15,6,2462.24,75.33,71.43,"Immediate manager check-in, overtime cap, and entry-level pay/commission review"
+Research & Development,Research Scientist,Critical Risk,24,13,11,2572.29,69.05,54.17,"Immediate manager check-in, overtime cap, and entry-level pay/commission review"
+Research & Development,Laboratory Technician,High Risk,16,8,8,3685.94,74.05,50.0,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Human Resources,Human Resources,Critical Risk,2,1,1,2765.0,58.66,50.0,"Immediate manager check-in, overtime cap, and entry-level pay/commission review"
+Human Resources,Human Resources,High Risk,7,3,4,4401.0,58.87,42.86,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Sales,Sales Executive,High Risk,31,13,18,7556.61,71.74,41.94,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Research & Development,Manager,High Risk,6,2,4,16143.33,43.81,33.33,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Sales,Sales Representative,Moderate Risk,57,18,39,2442.19,63.62,31.58,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Human Resources,Human Resources,Moderate Risk,23,7,16,2783.22,46.87,30.43,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Research & Development,Research Scientist,High Risk,33,10,23,3568.45,52.86,30.3,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Sales,Sales Representative,Low Risk,11,3,8,4098.27,61.44,27.27,Standard quarterly engagement pulse and recognition
+Sales,Manager,High Risk,4,1,3,16861.75,60.84,25.0,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Sales,Sales Executive,Moderate Risk,43,10,33,6566.98,52.85,23.26,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Research & Development,Laboratory Technician,Moderate Risk,135,29,106,2648.3,49.29,21.48,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Sales,Sales Executive,Low Risk,252,34,218,6907.46,35.3,13.49,Standard quarterly engagement pulse and recognition
+Research & Development,Research Scientist,Moderate Risk,143,18,125,2597.72,24.29,12.59,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Research & Development,Manufacturing Director,Moderate Risk,16,2,14,6889.56,40.28,12.5,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Research & Development,Research Director,High Risk,8,1,7,16314.5,29.22,12.5,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Research & Development,Healthcare Representative,Moderate Risk,17,2,15,6836.53,23.6,11.76,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Research & Development,Laboratory Technician,Low Risk,87,10,77,4255.46,40.01,11.49,Standard quarterly engagement pulse and recognition
+Research & Development,Healthcare Representative,High Risk,15,1,14,8227.33,39.86,6.67,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Research & Development,Research Scientist,Low Risk,92,6,86,4294.61,25.06,6.52,Standard quarterly engagement pulse and recognition
+Research & Development,Manufacturing Director,High Risk,16,1,15,7507.38,52.54,6.25,"Rebalance workload, address job/work-life friction, and schedule stay interview"
+Research & Development,Manufacturing Director,Low Risk,113,7,106,7322.51,17.46,6.19,Standard quarterly engagement pulse and recognition
+Research & Development,Healthcare Representative,Low Risk,99,6,93,7541.79,17.32,6.06,Standard quarterly engagement pulse and recognition
+Human Resources,Human Resources,Low Risk,20,1,19,5995.4,34.85,5.0,Standard quarterly engagement pulse and recognition
+Sales,Manager,Low Risk,26,1,25,17169.31,17.5,3.85,Standard quarterly engagement pulse and recognition
+Research & Development,Manager,Low Risk,41,1,40,17222.1,14.03,2.44,Standard quarterly engagement pulse and recognition
+Research & Development,Research Director,Low Risk,64,1,63,15841.08,8.56,1.56,Standard quarterly engagement pulse and recognition
+Human Resources,Manager,Low Risk,9,0,9,18368.11,20.59,0.0,Standard quarterly engagement pulse and recognition
+Research & Development,Research Director,Moderate Risk,8,0,8,17292.38,13.78,0.0,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Research & Development,Manager,Moderate Risk,7,0,7,17438.86,13.15,0.0,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Sales,Manager,Moderate Risk,7,0,7,16381.29,34.96,0.0,Strengthen 0-2 yr onboarding mentorship and career-path clarity
+Human Resources,Manager,High Risk,2,0,2,16831.0,25.25,0.0,"Rebalance workload, address job/work-life friction, and schedule stay interview"

@@ -1,0 +1,125 @@
+{
+  "raw_shape": [
+    1470,
+    35
+  ],
+  "cleaned_shape": [
+    1470,
+    44
+  ],
+  "dropped_columns": {
+    "columns": [
+      "EmployeeCount",
+      "Over18",
+      "StandardHours"
+    ],
+    "reason": "Zero-variance constant columns (EmployeeCount=1, Over18='Y', StandardHours=80)."
+  },
+  "retained_outliers_rationale": "IQR-flagged upper values in MonthlyIncome, TotalWorkingYears, YearsAtCompany, and YearsSinceLastPromotion represent valid senior/long-tenured employees and passed all logical consistency checks; retained to preserve workforce reality.",
+  "added_columns": [
+    "AttritionFlag",
+    "OverTimeFlag",
+    "AgeGroup",
+    "IncomeBand",
+    "TenureBand",
+    "EducationLabel",
+    "JobSatisfactionLabel",
+    "EnvironmentSatisfactionLabel",
+    "RelationshipSatisfactionLabel",
+    "WorkLifeBalanceLabel",
+    "JobInvolvementLabel",
+    "PerformanceRatingLabel"
+  ],
+  "quality_report": {
+    "rows": 1470,
+    "columns": 35,
+    "missing_total": 0,
+    "missing_by_column": {},
+    "exact_duplicate_rows": 0,
+    "unique_employee_numbers": 1470,
+    "constant_columns": [
+      "EmployeeCount",
+      "Over18",
+      "StandardHours"
+    ],
+    "consistency_checks": {
+      "years_at_company_gt_total_working_years": 0,
+      "years_in_role_gt_years_at_company": 0,
+      "years_with_manager_gt_years_at_company": 0,
+      "years_since_promo_gt_years_at_company": 0,
+      "age_under_18": 0,
+      "min_career_start_age": 18,
+      "negative_numeric_values": 0
+    },
+    "iqr_outliers": {
+      "MonthlyIncome": {
+        "outlier_count": 114,
+        "q1": 2911.0,
+        "q3": 8379.0,
+        "min": 1009.0,
+        "max": 19999.0
+      },
+      "NumCompaniesWorked": {
+        "outlier_count": 52,
+        "q1": 1.0,
+        "q3": 4.0,
+        "min": 0.0,
+        "max": 9.0
+      },
+      "StockOptionLevel": {
+        "outlier_count": 85,
+        "q1": 0.0,
+        "q3": 1.0,
+        "min": 0.0,
+        "max": 3.0
+      },
+      "TotalWorkingYears": {
+        "outlier_count": 63,
+        "q1": 6.0,
+        "q3": 15.0,
+        "min": 0.0,
+        "max": 40.0
+      },
+      "TrainingTimesLastYear": {
+        "outlier_count": 238,
+        "q1": 2.0,
+        "q3": 3.0,
+        "min": 0.0,
+        "max": 6.0
+      },
+      "YearsAtCompany": {
+        "outlier_count": 104,
+        "q1": 3.0,
+        "q3": 9.0,
+        "min": 0.0,
+        "max": 40.0
+      },
+      "YearsInCurrentRole": {
+        "outlier_count": 21,
+        "q1": 2.0,
+        "q3": 7.0,
+        "min": 0.0,
+        "max": 18.0
+      },
+      "YearsSinceLastPromotion": {
+        "outlier_count": 107,
+        "q1": 0.0,
+        "q3": 3.0,
+        "min": 0.0,
+        "max": 15.0
+      },
+      "YearsWithCurrManager": {
+        "outlier_count": 14,
+        "q1": 2.0,
+        "q3": 7.0,
+        "min": 0.0,
+        "max": 17.0
+      }
+    }
+  },
+  "attrition_counts": {
+    "No": 1233,
+    "Yes": 237
+  },
+  "attrition_rate_pct": 16.12
+}

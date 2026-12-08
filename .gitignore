@@ -1,0 +1,32 @@
+# Raw dataset & sensitive files (never commit)
+data/raw/
+*.env
+.env
+.env.*
+!.env.example
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs & temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Power BI temporary/lock files
+powerbi/*.tmp
+powerbi/~$*
+
+# IDE settings
+.vscode/
+.idea/

@@ -1,0 +1,328 @@
+{
+  "best_model": "Logistic Regression",
+  "selection_criterion": "Highest held-out ROC-AUC and F1-score on stratified 80/20 split with class-balanced training.",
+  "train_rows": 1176,
+  "test_rows": 294,
+  "test_positive_count": 47,
+  "majority_class_baseline_accuracy": 0.8401,
+  "feature_columns": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager",
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ],
+  "numeric_features": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "categorical_features": [
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ],
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc_mean": 0.8282,
+      "cv_f1_mean": 0.4844,
+      "accuracy": 0.7551,
+      "precision": 0.3529,
+      "recall": 0.6383,
+      "f1_score": 0.4545,
+      "roc_auc": 0.807
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc_mean": 0.8019,
+      "cv_f1_mean": 0.4532,
+      "accuracy": 0.8435,
+      "precision": 0.5122,
+      "recall": 0.4468,
+      "f1_score": 0.4773,
+      "roc_auc": 0.7938
+    },
+    {
+      "model": "Decision Tree",
+      "cv_roc_auc_mean": 0.6853,
+      "cv_f1_mean": 0.3808,
+      "accuracy": 0.7517,
+      "precision": 0.3289,
+      "recall": 0.5319,
+      "f1_score": 0.4065,
+      "roc_auc": 0.6855
+    }
+  ],
+  "confusion_matrices": {
+    "Logistic Regression": [
+      [
+        192,
+        55
+      ],
+      [
+        17,
+        30
+      ]
+    ],
+    "Decision Tree": [
+      [
+        196,
+        51
+      ],
+      [
+        22,
+        25
+      ]
+    ],
+    "Random Forest": [
+      [
+        227,
+        20
+      ],
+      [
+        26,
+        21
+      ]
+    ]
+  },
+  "top_15_features_best_model": [
+    {
+      "feature": "JobRole_Laboratory Technician",
+      "importance": 1.067779185869115,
+      "coefficient": 1.067779185869115,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "JobRole_Research Director",
+      "importance": 1.0498710820201709,
+      "coefficient": -1.0498710820201709,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "BusinessTravel_Non-Travel",
+      "importance": 0.8991046624655546,
+      "coefficient": -0.8991046624655546,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "JobRole_Sales Representative",
+      "importance": 0.8879330216891534,
+      "coefficient": 0.8879330216891534,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "OverTime_No",
+      "importance": 0.8273196659444689,
+      "coefficient": -0.8273196659444689,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "OverTime_Yes",
+      "importance": 0.776976429391704,
+      "coefficient": 0.776976429391704,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "BusinessTravel_Travel_Frequently",
+      "importance": 0.7719335884303732,
+      "coefficient": 0.7719335884303732,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "EducationField_Other",
+      "importance": 0.6672503446347505,
+      "coefficient": -0.6672503446347505,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "TotalWorkingYears",
+      "importance": 0.5658012047926214,
+      "coefficient": -0.5658012047926214,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "EducationField_Human Resources",
+      "importance": 0.5513582006745428,
+      "coefficient": 0.5513582006745428,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "JobRole_Healthcare Representative",
+      "importance": 0.5476903418364898,
+      "coefficient": -0.5476903418364898,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "JobLevel",
+      "importance": 0.495322978014609,
+      "coefficient": 0.495322978014609,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "YearsSinceLastPromotion",
+      "importance": 0.49038534278817386,
+      "coefficient": 0.49038534278817386,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "MaritalStatus_Single",
+      "importance": 0.46026777871952534,
+      "coefficient": 0.46026777871952534,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "NumCompaniesWorked",
+      "importance": 0.4477602503895085,
+      "coefficient": 0.4477602503895085,
+      "direction": "increases_attrition"
+    }
+  ],
+  "top_15_features_logistic_regression": [
+    {
+      "feature": "JobRole_Laboratory Technician",
+      "importance": 1.067779185869115,
+      "coefficient": 1.067779185869115,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "JobRole_Research Director",
+      "importance": 1.0498710820201709,
+      "coefficient": -1.0498710820201709,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "BusinessTravel_Non-Travel",
+      "importance": 0.8991046624655546,
+      "coefficient": -0.8991046624655546,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "JobRole_Sales Representative",
+      "importance": 0.8879330216891534,
+      "coefficient": 0.8879330216891534,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "OverTime_No",
+      "importance": 0.8273196659444689,
+      "coefficient": -0.8273196659444689,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "OverTime_Yes",
+      "importance": 0.776976429391704,
+      "coefficient": 0.776976429391704,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "BusinessTravel_Travel_Frequently",
+      "importance": 0.7719335884303732,
+      "coefficient": 0.7719335884303732,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "EducationField_Other",
+      "importance": 0.6672503446347505,
+      "coefficient": -0.6672503446347505,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "TotalWorkingYears",
+      "importance": 0.5658012047926214,
+      "coefficient": -0.5658012047926214,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "EducationField_Human Resources",
+      "importance": 0.5513582006745428,
+      "coefficient": 0.5513582006745428,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "JobRole_Healthcare Representative",
+      "importance": 0.5476903418364898,
+      "coefficient": -0.5476903418364898,
+      "direction": "decreases_attrition"
+    },
+    {
+      "feature": "JobLevel",
+      "importance": 0.495322978014609,
+      "coefficient": 0.495322978014609,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "YearsSinceLastPromotion",
+      "importance": 0.49038534278817386,
+      "coefficient": 0.49038534278817386,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "MaritalStatus_Single",
+      "importance": 0.46026777871952534,
+      "coefficient": 0.46026777871952534,
+      "direction": "increases_attrition"
+    },
+    {
+      "feature": "NumCompaniesWorked",
+      "importance": 0.4477602503895085,
+      "coefficient": 0.4477602503895085,
+      "direction": "increases_attrition"
+    }
+  ],
+  "evaluation_figures": [
+    "reports\\figures\\15_ml_roc_curves.png",
+    "reports\\figures\\16_ml_confusion_matrices.png",
+    "reports\\figures\\17_ml_top_features.png"
+  ],
+  "saved_model_path": "models\\best_attrition_model.joblib"
+}
